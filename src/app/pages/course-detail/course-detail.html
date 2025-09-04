@@ -1,0 +1,10 @@
+@if (!course) {
+  <h2>Not found</h2>
+} @else {
+  <button (click)="previous()">⬅️</button>
+  <button (click)="next()">➡️</button>
+  <h2>{{course.name}}</h2>
+  <p>{{course.description}}</p>
+  <p>Formateur : {{course.teacher}}</p>
+}
+<a routerLink="/">Retour à la liste</a>

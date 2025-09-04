@@ -1,0 +1,6 @@
+@for (course of courses; track course.id) {
+  <div class="card-item" [routerLink]="'/' + course.id">
+    <h2>{{ course.name }}</h2>
+    <p>Formateur : {{ course.teacher }}</p>
+  </div>
+}
